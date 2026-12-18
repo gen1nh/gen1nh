@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Geninho — UI/UX Designer trabalhando no Figma: canvas com frames web Hero / Perfil e Projetos, painel de camadas, seleção, componentes, auto layout, cursor colaborativo e conector de protótipo saindo do botão Ver projetos." width="100%" />
+  <img src="assets/banner.svg" alt="Geninho, UI/UX Designer, trabalhando no Figma. Canvas com os frames web Hero / Perfil e Projetos, painel de camadas, seleção, componentes, auto layout, cursor colaborativo e conector de protótipo saindo do botão Ver projetos." width="100%" />
 </p>
 
 <p align="center">
@@ -10,25 +10,27 @@
 
 ## Olá, eu sou o Genisson (Geninho) 👋
 
-**UI/UX Designer** em Lagarto, Sergipe — desenho apps, dashboards e sistemas internos, do fluxo e wireframe ao design system e protótipo navegável no Figma.
+Sou **UI/UX Designer** e moro em Lagarto, Sergipe. Desenho apps, dashboards e sistemas internos, do fluxo e do wireframe até o design system e o protótipo navegável no Figma.
 
-Trabalho com design desde 2021 e, desde outubro de 2024, sou designer gráfico e UI/UX no **Grupo José Augusto Vieira (Maratá)**, na equipe de Comunicação & Produto. Lá desenho produtos como o **e-agro**, o **Gestor** e a **Intranet JAV** — ferramentas usadas no dia a dia da operação.
+Trabalho com design desde 2021. Desde outubro de 2024, sou designer gráfico e UI/UX no **Grupo José Augusto Vieira (Maratá)**, na equipe de Comunicação & Produto. Lá, desenho produtos como o **e-agro**, o **Gestor** e a **Intranet JAV**, que fazem parte da rotina da operação.
 
-Fora do trabalho, construo produtos próprios pra aprender fazendo: design, código e publicação na mão.
+Fora do trabalho, eu crio o que tenho necessidade: uma tela, um código, um site, um app, um programa. É assim que vou aprendendo e testando ideias.
 
 ## Projetos próprios
 
-- 🎨 **[Pincel Guia](https://pincel-guia.vercel.app/)** — estúdio gratuito e open source pra pintura de miniaturas: cursos, mistura de tintas com cor espectral, catálogo de tintas, cel shading 2D/3D, estudos de estilo com IA e orçamento com exportação em PDF/PNG. ([código](https://github.com/gen1nh/pincel-guia))
-- ⚖️ **WeightGoal** — app iOS em SwiftUI pra acompanhar meta de peso: refeições, calorias restantes, lista de compras e ajuste dinâmico da meta.
-- 📷 **NodeCam / Resin Cam** — monitoramento remoto e timelapse pra impressora 3D de resina usando um celular Android dedicado, sem PC ligado.
+- 🎨 **[Pincel Guia](https://pincel-guia.vercel.app/)**: estúdio gratuito e open source pra pintura de miniaturas. Tem cursos, mistura de tintas com cor espectral, catálogo de tintas, cel shading 2D/3D, estudos de estilo com IA e orçamento com exportação em PDF/PNG. ([código](https://github.com/gen1nh/pincel-guia))
+- ⚖️ **WeightGoal**: app iOS em SwiftUI pra acompanhar meta de peso, com refeições, calorias restantes, lista de compras e ajuste dinâmico da meta.
+- 📷 **NodeCam / Resin Cam**: monitoramento remoto e timelapse pra impressora 3D de resina usando um celular Android dedicado, sem deixar PC ligado.
 
 ## Como eu trabalho
 
-- Começo pelo fluxo e pelo problema, não pela tela bonita
-- Componentes reutilizáveis com variantes e estados, espaçamento consistente
-- Protótipo funcional pra validar antes de desenvolver
-- Acessibilidade e usabilidade como parte do desenho, não como revisão no fim
-- Quando dá, eu mesmo implemento: React, TypeScript e React Native
+Quando recebo uma tarefa, começo tentando pensar como o usuário. Também tento ser o cliente. Penso nos cenários em que aquilo pode ajudar ou atrapalhar, no ambiente em que a pessoa convive e nos detalhes que mudam o uso no dia a dia.
+
+Depois, desenvolvo o fluxo. Às vezes começo pelo wireframe. Em outras, já crio um protótipo navegável em HTML ou React, porque mexendo na tela eu enxergo coisas que no desenho parado não aparecem. Gosto de criar as ideias enquanto vou mexendo.
+
+Hoje também uso IA no meu fluxo pra imaginar possibilidades e extrair o máximo da ideia que tive. Isso me ajuda a identificar problemas mais rápido, mas quem decide continua sendo o uso real: converso com a equipe e com o usuário pra entender onde eles travam e o que realmente ajudaria a melhorar.
+
+No fim, meu norte é entregar não apenas uma tela bonita, mas uma tela usável, dinâmica e intuitiva. Pensar nos cenários também me mostra as limitações do projeto, e é melhor descobrir isso cedo do que depois que a tela já está pronta.
 
 ## Skills
 
@@ -45,10 +47,6 @@ Fora do trabalho, construo produtos próprios pra aprender fazendo: design, cód
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gen1nh&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=9ca3af&text_color=9ca3af&icon_color=239261" height="145" alt="Estatísticas do GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api?username=gen1nh&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=9ca3af&text_color=9ca3af&icon_color=239261" height="145" alt="Estatísticas do GitHub" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=gen1nh&layout=compact&langs_count=5&hide_border=true&bg_color=00000000&title_color=9ca3af&text_color=9ca3af" height="145" alt="Linguagens mais usadas" />
-</p>
-
-<p align="center">
-  <img alt="Grade de contribuições" src="https://raw.githubusercontent.com/gen1nh/assets-readme/main/github-contribution-grid-snake.svg" />
 </p>
