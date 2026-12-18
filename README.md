@@ -23,7 +23,7 @@ No Grupo José Augusto Vieira, eu criei o design destes produtos:
 
 | Projeto | O que é |
 | --- | --- |
-| **[Fundação JAV](https://www.fjav.com.br)**<br><sub>[site](https://www.fjav.com.br)</sub> | Site institucional da Fundação José Augusto Vieira. |
+| **[Fundação JAV](https://www.fundacaojav.com.br/)**<br><sub>[site](https://www.fundacaojav.com.br/)</sub> | Site institucional da Fundação José Augusto Vieira. |
 | **Talentos Maratá** | Banco de talentos voltado ao recrutamento. |
 | **[e-agro](https://play.google.com/store/apps/details?id=com.marataapps.eagro)**<br><sub>[Google Play](https://play.google.com/store/apps/details?id=com.marataapps.eagro)</sub> | Sistema voltado à rotina do agro. |
 | **[Gestor](https://play.google.com/store/apps/details?id=br.com.marata.alimentacaoanimal)**<br><sub>[Google Play](https://play.google.com/store/apps/details?id=br.com.marata.alimentacaoanimal)</sub> | App usado pela equipe em campo. |
