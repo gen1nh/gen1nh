@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://gen1nh.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-gen1nh.github.io-239261?style=flat-square" alt="Portfólio" /></a>
   <a href="https://www.linkedin.com/in/gen1nh/"><img src="https://img.shields.io/badge/LinkedIn-gen1nh-239261?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://pincel-guia.vercel.app/"><img src="https://img.shields.io/badge/Pincel%20Guia-no%20ar-1a734c?style=flat-square" alt="Pincel Guia" /></a>
   <a href="https://www.instagram.com/gen1nh"><img src="https://img.shields.io/badge/Instagram-%40gen1nh-3a3f3d?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -22,10 +23,10 @@ No Grupo José Augusto Vieira, eu criei o design destes produtos:
 
 | Projeto | O que é |
 | --- | --- |
-| **Fundação JAV** | Site institucional da Fundação José Augusto Vieira. |
+| **[Fundação JAV](https://www.fjav.com.br)**<br><sub>[site](https://www.fjav.com.br)</sub> | Site institucional da Fundação José Augusto Vieira. |
 | **Talentos Maratá** | Banco de talentos voltado ao recrutamento. |
-| **e-agro** | Sistema voltado à rotina do agro. |
-| **Gestor** | App usado pela equipe em campo. |
+| **[e-agro](https://play.google.com/store/apps/details?id=com.marataapps.eagro)**<br><sub>[Google Play](https://play.google.com/store/apps/details?id=com.marataapps.eagro)</sub> | Sistema voltado à rotina do agro. |
+| **[Gestor](https://play.google.com/store/apps/details?id=br.com.marata.alimentacaoanimal)**<br><sub>[Google Play](https://play.google.com/store/apps/details?id=br.com.marata.alimentacaoanimal)</sub> | App usado pela equipe em campo. |
 | **Intranet JAV** | Portal interno da empresa. |
 
 ## Projetos próprios
@@ -35,7 +36,7 @@ No Grupo José Augusto Vieira, eu criei o design destes produtos:
 | **[Pincel Guia](https://pincel-guia.vercel.app/)**<br><sub>[site](https://pincel-guia.vercel.app/) · [código](https://github.com/gen1nh/pincel-guia)</sub> | Estúdio gratuito e open source pra pintura de miniaturas. Tem cursos, mistura de tintas com cor espectral, catálogo de tintas, cel shading 2D/3D, estudos de estilo com IA e orçamento com exportação em PDF/PNG. | React · TypeScript |
 | **WeightGoal** | App que eu fiz pra acompanhar minha meta de peso. Mostra as refeições do dia, quanto ainda falta comer, a lista de compras e ajusta a meta conforme o peso muda. | SwiftUI |
 | **NodeCam / Resin Cam** | Monitoramento remoto e timelapse pra minha impressora 3D de resina. Uso um celular Android dedicado como câmera, sem precisar deixar o PC ligado. | Kotlin · Android |
-| **[Kotonoha](https://github.com/gen1nh/kotonoha)**<br><sub>[código](https://github.com/gen1nh/kotonoha)</sub> | App pessoal que estou criando pra aprender japonês. Tem jornada guiada, microlições, prática no contexto, checkpoints, revisão espaçada, biblioteca de referência e escrita. O curso N5 ainda está em construção. | React · Vite · TypeScript |
+| **[Kotonoha](https://github.com/gen1nh/kotonoha)**<br><sub>[código](https://github.com/gen1nh/kotonoha)</sub> | App pessoal que estou criando pra aprender japonês. Tem jornada guiada, microlições, prática no contexto, checkpoints, revisão espaçada, biblioteca de referência e escrita. O curso N5 ainda está em construção. | React · Vite · JavaScript |
 
 ## Como eu trabalho
 
