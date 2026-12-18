@@ -12,9 +12,21 @@
 
 Sou **UI/UX Designer** e moro em Lagarto, Sergipe. Desenho apps, dashboards e sistemas internos, do fluxo e do wireframe até o design system e o protótipo navegável no Figma.
 
-Trabalho com design desde 2021. Desde outubro de 2024, sou designer gráfico e UI/UX no **Grupo José Augusto Vieira (Maratá)**, na equipe de Comunicação & Produto. Lá, desenho produtos como o **e-agro**, o **Gestor** e a **Intranet JAV**, que fazem parte da rotina da operação.
+Trabalho com design desde 2021. Desde outubro de 2024, sou designer gráfico e UI/UX no **Grupo José Augusto Vieira (Maratá)**, na equipe de Comunicação & Produto.
 
 Fora do trabalho, eu crio o que tenho necessidade: uma tela, um código, um site, um app, um programa. É assim que vou aprendendo e testando ideias.
+
+## Projetos no trabalho
+
+No Grupo José Augusto Vieira, eu criei o design destes produtos:
+
+| Projeto | O que é |
+| --- | --- |
+| **Fundação JAV** | Site institucional da Fundação José Augusto Vieira. |
+| **Talentos Maratá** | Banco de talentos voltado ao recrutamento. |
+| **e-agro** | Sistema voltado à rotina do agro. |
+| **Gestor** | App usado pela equipe em campo. |
+| **Intranet JAV** | Portal interno da empresa. |
 
 ## Projetos próprios
 
@@ -23,6 +35,7 @@ Fora do trabalho, eu crio o que tenho necessidade: uma tela, um código, um site
 | **[Pincel Guia](https://pincel-guia.vercel.app/)**<br><sub>[site](https://pincel-guia.vercel.app/) · [código](https://github.com/gen1nh/pincel-guia)</sub> | Estúdio gratuito e open source pra pintura de miniaturas. Tem cursos, mistura de tintas com cor espectral, catálogo de tintas, cel shading 2D/3D, estudos de estilo com IA e orçamento com exportação em PDF/PNG. | React · TypeScript |
 | **WeightGoal** | App que eu fiz pra acompanhar minha meta de peso. Mostra as refeições do dia, quanto ainda falta comer, a lista de compras e ajusta a meta conforme o peso muda. | SwiftUI |
 | **NodeCam / Resin Cam** | Monitoramento remoto e timelapse pra minha impressora 3D de resina. Uso um celular Android dedicado como câmera, sem precisar deixar o PC ligado. | Kotlin · Android |
+| **[Kotonoha](https://github.com/gen1nh/kotonoha)**<br><sub>[código](https://github.com/gen1nh/kotonoha)</sub> | App pessoal que estou criando pra aprender japonês. Tem jornada guiada, microlições, prática no contexto, checkpoints, revisão espaçada, biblioteca de referência e escrita. O curso N5 ainda está em construção. | React · Vite · TypeScript |
 
 ## Como eu trabalho
 
