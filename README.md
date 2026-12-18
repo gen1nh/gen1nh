@@ -8,7 +8,7 @@
   <a href="https://www.instagram.com/gen1nh"><img src="https://img.shields.io/badge/Instagram-%40gen1nh-3a3f3d?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
-## Olá, eu sou o Genisson (Geninho) 👋
+## Olá, eu sou o Genisson (Geninho)
 
 Sou **UI/UX Designer** e moro em Lagarto, Sergipe. Desenho apps, dashboards e sistemas internos, do fluxo e do wireframe até o design system e o protótipo navegável no Figma.
 
@@ -18,9 +18,11 @@ Fora do trabalho, eu crio o que tenho necessidade: uma tela, um código, um site
 
 ## Projetos próprios
 
-- 🎨 **[Pincel Guia](https://pincel-guia.vercel.app/)**: estúdio gratuito e open source pra pintura de miniaturas. Tem cursos, mistura de tintas com cor espectral, catálogo de tintas, cel shading 2D/3D, estudos de estilo com IA e orçamento com exportação em PDF/PNG. ([código](https://github.com/gen1nh/pincel-guia))
-- ⚖️ **WeightGoal**: app iOS em SwiftUI pra acompanhar meta de peso, com refeições, calorias restantes, lista de compras e ajuste dinâmico da meta.
-- 📷 **NodeCam / Resin Cam**: monitoramento remoto e timelapse pra impressora 3D de resina usando um celular Android dedicado, sem deixar PC ligado.
+| Projeto | O que é | Feito com |
+| --- | --- | --- |
+| **[Pincel Guia](https://pincel-guia.vercel.app/)**<br><sub>[site](https://pincel-guia.vercel.app/) · [código](https://github.com/gen1nh/pincel-guia)</sub> | Estúdio gratuito e open source pra pintura de miniaturas. Tem cursos, mistura de tintas com cor espectral, catálogo de tintas, cel shading 2D/3D, estudos de estilo com IA e orçamento com exportação em PDF/PNG. | React · TypeScript |
+| **WeightGoal** | App que eu fiz pra acompanhar minha meta de peso. Mostra as refeições do dia, quanto ainda falta comer, a lista de compras e ajusta a meta conforme o peso muda. | SwiftUI |
+| **NodeCam / Resin Cam** | Monitoramento remoto e timelapse pra minha impressora 3D de resina. Uso um celular Android dedicado como câmera, sem precisar deixar o PC ligado. | Kotlin · Android |
 
 ## Como eu trabalho
 
