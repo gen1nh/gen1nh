@@ -1,79 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360"
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240"
   font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" role="img"
-  aria-label="Geninho, UI/UX Designer. Apps, dashboards e sistemas internos. Frames de fluxo, tela e protótipo ligados no Figma.">
+  aria-label="Geninho, UI/UX Designer. Apps, dashboards e sistemas internos.">
   <defs>
     <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse">
       <circle cx="18" cy="18" r="1.4" fill="#34373C"/>
     </pattern>
   </defs>
-  <rect width="1200" height="360" fill="#1B1D20"/>
-  <rect width="1200" height="360" fill="url(#dots)"/>
+  <rect width="1200" height="240" fill="#1B1D20"/>
+  <rect width="1200" height="240" fill="url(#dots)"/>
 
-  <!-- Texto -->
-  <text x="72" y="140" font-size="56" font-weight="800" fill="#F5F5F5">Geninho</text>
-  <text x="74" y="188" font-size="27" font-weight="700" fill="#9AD1FF">UI/UX Designer</text>
-  <text x="74" y="223" font-size="18" fill="#A7ADB5">Apps, dashboards e</text>
-  <text x="74" y="249" font-size="18" fill="#A7ADB5">sistemas internos</text>
-  <rect x="74" y="276" width="150" height="40" rx="8" fill="#239261"/>
-  <text x="149" y="302" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Ver projetos</text>
+  <text x="600" y="104" font-size="64" font-weight="800" fill="#F5F5F5" text-anchor="middle">Geninho</text>
+  <text x="600" y="146" font-size="27" font-weight="700" fill="#9AD1FF" text-anchor="middle">UI/UX Designer</text>
+  <text x="600" y="182" font-size="17" fill="#A7ADB5" text-anchor="middle">Apps, dashboards e sistemas internos</text>
 
-  <!-- Frame: Fluxo -->
-  <text x="610" y="92" font-size="14" fill="#0D99FF">Fluxo</text>
-  <rect x="610" y="104" width="150" height="168" rx="8" fill="#16181B" stroke="#3A3F44"/>
-  <circle cx="630" cy="116" r="4" fill="#787E86"/>
-  <line x1="626" y1="128" x2="744" y2="128" stroke="#3A3F44"/>
-  <rect x="626" y="142" width="118" height="34" fill="none" stroke="#787E86" stroke-width="2"/>
-  <rect x="626" y="188" width="56" height="34" fill="none" stroke="#787E86" stroke-width="2"/>
-  <rect x="692" y="188" width="52" height="34" fill="none" stroke="#787E86" stroke-width="2"/>
-  <rect x="626" y="234" width="72" height="20" fill="none" stroke="#787E86" stroke-width="2"/>
-
-  <!-- Conector 1 -->
-  <line x1="766" y1="188" x2="800" y2="188" stroke="#0D99FF" stroke-width="3"/>
-  <polygon points="806,188 796,182 796,194" fill="#0D99FF"/>
-  <circle cx="766" cy="188" r="4" fill="#0D99FF">
-    <animate attributeName="cx" values="766;800" dur="1.6s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="1.6s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- Frame: Tela -->
-  <text x="812" y="92" font-size="14" fill="#0D99FF">Tela</text>
-  <rect x="812" y="104" width="150" height="168" rx="8" fill="#16181B" stroke="#3A3F44"/>
-  <circle cx="832" cy="116" r="4" fill="#787E86"/>
-  <line x1="828" y1="128" x2="946" y2="128" stroke="#3A3F44"/>
-  <rect x="828" y="142" width="94" height="22" rx="4" fill="#464C54"/>
-  <rect x="828" y="176" width="118" height="10" rx="5" fill="#34393F"/>
-  <rect x="828" y="194" width="102" height="10" rx="5" fill="#34393F"/>
-  <rect x="828" y="222" width="72" height="26" rx="6" fill="#34393F"/>
-
-  <!-- Conector 2 -->
-  <line x1="968" y1="188" x2="1002" y2="188" stroke="#0D99FF" stroke-width="3"/>
-  <polygon points="1008,188 998,182 998,194" fill="#0D99FF"/>
-  <circle cx="968" cy="188" r="4" fill="#0D99FF">
-    <animate attributeName="cx" values="968;1002" dur="1.6s" begin="0.8s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="1.6s" begin="0.8s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- Frame: Protótipo -->
-  <text x="1014" y="92" font-size="14" fill="#0D99FF">Protótipo</text>
-  <rect x="1014" y="104" width="150" height="168" rx="8" fill="#16181B" stroke="#3A3F44"/>
-  <rect x="1012" y="102" width="154" height="172" rx="9" fill="none" stroke="#0D99FF" stroke-width="2" opacity="0">
-    <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.25;0.75;1" dur="3.2s" repeatCount="indefinite"/>
-  </rect>
-  <circle cx="1034" cy="116" r="4" fill="#787E86"/>
-  <line x1="1030" y1="128" x2="1148" y2="128" stroke="#3A3F44"/>
-  <text x="1030" y="157" font-size="17" font-weight="700" fill="#F5F5F5">Projetos</text>
-  <rect x="1030" y="172" width="118" height="10" rx="5" fill="#34393F"/>
-  <rect x="1030" y="190" width="96" height="10" rx="5" fill="#34393F"/>
-  <rect x="1030" y="220" width="76" height="28" rx="6" fill="#239261"/>
-  <text x="1044" y="239" font-size="13" font-weight="700" fill="#FFFFFF">Abrir</text>
+  <!-- Seleção do nome -->
+  <g fill="#FFFFFF" stroke="#0D99FF" stroke-width="2">
+    <rect x="455" y="44" width="290" height="76" fill="none"/>
+    <rect x="450" y="39" width="10" height="10"/>
+    <rect x="590" y="39" width="10" height="10"/>
+    <rect x="740" y="39" width="10" height="10"/>
+    <rect x="450" y="77" width="10" height="10"/>
+    <rect x="740" y="77" width="10" height="10"/>
+    <rect x="450" y="115" width="10" height="10"/>
+    <rect x="590" y="115" width="10" height="10"/>
+    <rect x="740" y="115" width="10" height="10"/>
+  </g>
 
   <!-- Cursor colaborativo -->
   <g>
     <animateTransform attributeName="transform" type="translate"
       values="0 0;-8 -6;0 0" keyTimes="0;0.5;1" dur="3.2s" repeatCount="indefinite"/>
-    <polygon points="1088,238 1088,264 1096,257 1101,268 1106,265 1101,255 1110,255"
+    <polygon points="737,108 737,134 745,127 750,138 755,135 750,125 759,125"
       fill="#A259FF" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
-    <rect x="1108" y="256" width="74" height="26" rx="6" fill="#A259FF"/>
-    <text x="1118" y="274" font-size="13" font-weight="700" fill="#FFFFFF">Geninho</text>
+    <rect x="757" y="126" width="74" height="26" rx="6" fill="#A259FF"/>
+    <text x="767" y="144" font-size="13" font-weight="700" fill="#FFFFFF">Geninho</text>
   </g>
 </svg>
